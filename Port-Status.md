@@ -1,6 +1,6 @@
 # Port status
 
-*Español: [Estado del port](es-Estado-del-Port)*
+*Español: [Estado del port](Estado-del-Port)*
 
 ## Verified
 

@@ -1,6 +1,6 @@
 # Build and run
 
-*Español: [Compilar y ejecutar](es-Compilar-y-Ejecutar)*
+*Español: [Compilar y ejecutar](Compilar-y-Ejecutar)*
 
 ## Requirements
 

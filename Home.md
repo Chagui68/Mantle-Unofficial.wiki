@@ -2,7 +2,7 @@
 
 # Mantle — Unofficial 1.21.X port
 
-*Español: [Inicio](es-Inicio)*
+*Español: [Inicio](Inicio)*
 
 This wiki documents the unofficial port of **Mantle** from Minecraft 1.20.1 / Forge to
 **Minecraft 1.21.1 / NeoForge**. It is not affiliated with or endorsed by Slime Knights.

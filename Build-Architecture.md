@@ -1,6 +1,6 @@
 # Build architecture
 
-*Español: [Arquitectura del build](es-Arquitectura-del-Build)*
+*Español: [Arquitectura del build](Arquitectura-del-Build)*
 
 ![Build architecture](assets/build-pipeline.svg)
 

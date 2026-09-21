@@ -7,10 +7,10 @@
 * [Port status](Port-Status)
 
 **Español**
-* [Inicio](es-Inicio)
-* [Compilar y ejecutar](es-Compilar-y-Ejecutar)
-* [Arquitectura del build](es-Arquitectura-del-Build)
-* [Estado del port](es-Estado-del-Port)
+* [Inicio](Inicio)
+* [Compilar y ejecutar](Compilar-y-Ejecutar)
+* [Arquitectura del build](Arquitectura-del-Build)
+* [Estado del port](Estado-del-Port)
 
 ---
 [Repository](https://github.com/Chagui68/Mantle-Unofficial) ·

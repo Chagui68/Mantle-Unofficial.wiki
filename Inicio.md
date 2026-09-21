@@ -26,15 +26,15 @@ Entorno: Java 21 · Gradle 9.7.1 · ModDevGradle 2.0.147 · Stonecutter 0.9.8 ·
 
 ## Por dónde seguir
 
-* **[Compilar y ejecutar](es-Compilar-y-Ejecutar)** — ponerlo a compilar en local y añadir una
+* **[Compilar y ejecutar](Compilar-y-Ejecutar)** — ponerlo a compilar en local y añadir una
   versión nueva de Minecraft.
-* **[Arquitectura del build](es-Arquitectura-del-Build)** — cómo funciona el esquema de Stonecutter
+* **[Arquitectura del build](Arquitectura-del-Build)** — cómo funciona el esquema de Stonecutter
   y por qué se descartó Forge.
-* **[Estado del port](es-Estado-del-Port)** — qué se corrigió, qué está verificado y qué falta.
+* **[Estado del port](Estado-del-Port)** — qué se corrigió, qué está verificado y qué falta.
 
 ## Alcance de este fork
 
 Este fork existe para llevar Mantle a 1.21.x y que
 [Tinkers' Construct](https://github.com/Chagui68/TinkersConstruct-Unofficial) pueda portarse encima.
 Apunta **solo a NeoForge** — el motivo está en
-[Arquitectura del build](es-Arquitectura-del-Build).
+[Arquitectura del build](Arquitectura-del-Build).
